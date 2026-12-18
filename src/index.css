@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #08090b;
+  --color-charcoal: #141518;
+  --color-champagne: #c6a66b;
+  --color-silver: #bfc1c3;
+  --color-ivory: #f0ebdd;
+  --color-bronze: #80694a;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #08090b;
+    color: #f0ebdd;
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom hairline scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #08090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27282c;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #80694a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
